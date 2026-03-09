@@ -1,4 +1,4 @@
-package org.quen.soulring.api;
+package org.quen.qnsoulring.api;
 
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;

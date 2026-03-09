@@ -1,13 +1,13 @@
-package org.quen.soulring.runnable;
+package org.quen.qnsoulring.runnable;
 
 import eos.moe.dragoncore.api.SlotAPI;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.scheduler.BukkitRunnable;
-import org.quen.soulring.Config;
-import org.quen.soulring.util.MessageUtil;
-import org.quen.soulring.util.WorldTextureUtil;
+import org.quen.qnsoulring.Config;
+import org.quen.qnsoulring.util.MessageUtil;
+import org.quen.qnsoulring.util.WorldTextureUtil;
 
 import java.util.*;
 

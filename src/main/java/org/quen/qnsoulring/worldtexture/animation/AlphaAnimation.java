@@ -1,4 +1,4 @@
-package org.quen.soulring.worldtexture.animation;
+package org.quen.qnsoulring.worldtexture.animation;
 
 import eos.moe.dragoncore.api.worldtexture.animation.Animation;
 

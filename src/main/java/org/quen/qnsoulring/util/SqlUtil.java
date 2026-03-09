@@ -1,4 +1,4 @@
-package org.quen.soulring.util;
+package org.quen.qnsoulring.util;
 
 import java.io.File;
 import java.sql.*;

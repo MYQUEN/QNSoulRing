@@ -1,4 +1,4 @@
-package org.quen.soulring.util;
+package org.quen.qnsoulring.util;
 
 import eos.moe.dragoncore.api.worldtexture.WorldTexture;
 import eos.moe.dragoncore.api.worldtexture.animation.Animation;
@@ -8,7 +8,7 @@ import eos.moe.dragoncore.api.worldtexture.animation.TranslateAnimation;
 import org.bukkit.Bukkit;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.inventory.ItemStack;
-import org.quen.soulring.worldtexture.animation.AlphaAnimation;
+import org.quen.qnsoulring.worldtexture.animation.AlphaAnimation;
 
 import java.util.Random;
 import java.util.UUID;

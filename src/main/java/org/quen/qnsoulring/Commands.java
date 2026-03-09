@@ -1,12 +1,12 @@
-package org.quen.soulring;
+package org.quen.qnsoulring;
 
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabExecutor;
 import org.bukkit.entity.Player;
-import org.quen.soulring.manager.SummonManager;
-import org.quen.soulring.util.MessageUtil;
+import org.quen.qnsoulring.manager.SummonManager;
+import org.quen.qnsoulring.util.MessageUtil;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -34,7 +34,7 @@ public class Commands implements CommandExecutor, TabExecutor {
                         return true;
                     case "summon":
                         if (Config.config.getInt("conjure") == 0) {
-                            SummonManager.summonManager.getSummonRunnable(player).runTaskAsynchronously(SoulRing.main);
+                            SummonManager.summonManager.getSummonRunnable(player).runTaskAsynchronously(QNSoulRing.main);
                         }
                         return true;
                     case "help":

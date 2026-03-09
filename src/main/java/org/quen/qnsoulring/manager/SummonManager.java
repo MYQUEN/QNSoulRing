@@ -1,7 +1,7 @@
-package org.quen.soulring.manager;
+package org.quen.qnsoulring.manager;
 
 import org.bukkit.entity.Player;
-import org.quen.soulring.runnable.SummonRunnable;
+import org.quen.qnsoulring.runnable.SummonRunnable;
 
 import java.util.HashMap;
 import java.util.Map;

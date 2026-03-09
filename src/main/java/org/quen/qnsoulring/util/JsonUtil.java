@@ -1,4 +1,4 @@
-package org.quen.soulring.util;
+package org.quen.qnsoulring.util;
 
 import com.google.gson.Gson;
 

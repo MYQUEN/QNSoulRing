@@ -1,4 +1,4 @@
-package org.quen.soulring;
+package org.quen.qnsoulring;
 
 import org.bukkit.Location;
 import org.bukkit.World;
@@ -8,16 +8,16 @@ import org.bukkit.entity.Item;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.plugin.java.JavaPlugin;
-import org.quen.soulring.api.CirculateApi;
-import org.quen.soulring.listener.SummonListener;
-import org.quen.soulring.runnable.SummonRunnable;
-import org.quen.soulring.util.WorldTextureUtil;
+import org.quen.qnsoulring.api.CirculateApi;
+import org.quen.qnsoulring.listener.SummonListener;
+import org.quen.qnsoulring.runnable.SummonRunnable;
+import org.quen.qnsoulring.util.WorldTextureUtil;
 
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
-public final class SoulRing extends JavaPlugin {
-    public static SoulRing main;
+public final class QNSoulRing extends JavaPlugin {
+    public static QNSoulRing main;
 
     @Override
     public void onEnable() {

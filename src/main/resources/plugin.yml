@@ -1,6 +1,6 @@
 name: QNSoulRing
 version: 1.0.0
-main: org.quen.soulring.SoulRing
+main: org.quen.qnsoulring.QNSoulRing
 load: POSTWORLD
 authors: [MYQUEN]
 depend:

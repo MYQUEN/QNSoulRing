@@ -1,14 +1,14 @@
-package org.quen.soulring.listener;
+package org.quen.qnsoulring.listener;
 
 import eos.moe.dragoncore.api.event.KeyReleaseEvent;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerItemHeldEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
-import org.quen.soulring.Config;
-import org.quen.soulring.SoulRing;
-import org.quen.soulring.manager.SummonManager;
-import org.quen.soulring.runnable.SummonRunnable;
+import org.quen.qnsoulring.Config;
+import org.quen.qnsoulring.QNSoulRing;
+import org.quen.qnsoulring.manager.SummonManager;
+import org.quen.qnsoulring.runnable.SummonRunnable;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -32,7 +32,7 @@ public class SummonListener implements Listener {
     @EventHandler
     public void onKeyReleaseEvent(KeyReleaseEvent event) {
         if (Config.config.getInt("conjure") == 1) {
-            SummonManager.summonManager.getSummonRunnable(event.getPlayer(), event.getKey()).runTaskAsynchronously(SoulRing.main);
+            SummonManager.summonManager.getSummonRunnable(event.getPlayer(), event.getKey()).runTaskAsynchronously(QNSoulRing.main);
         }
     }
 }
