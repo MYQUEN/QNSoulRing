@@ -1,0 +1,14 @@
+name: QNSoulRing
+version: 1.0.0
+main: org.quen.soulring.SoulRing
+load: POSTWORLD
+authors: [MYQUEN]
+depend:
+  - DragonCore
+commands:
+  SoulRing:
+    aliases:
+      - qnsrg
+    permission: SoulRing.Permission
+    permission-message: 你没有权限
+    usage: §c指令错误

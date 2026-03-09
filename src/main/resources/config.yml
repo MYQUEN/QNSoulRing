@@ -1,0 +1,298 @@
+conjure: 1 #0是用指令，1是用按键/必填
+key: "MOUSE_RIGHT" #conjure使用按键MOUSE_RIGHT是右键/这个是使用按键时调用,不使用可以删
+type: 1 #0是用槽位，1是用手中物品lore/必填
+lore: true #true是使用lore/false是使用name/这个是使用槽位时调用,不使用可以删
+summonItem: false #召唤物品lore/必填
+summonItemLore: "武魂" #召唤物品lore/summonItem不开启可以删除
+delaySummon: 1500 #延迟召唤/必填
+cooling: 10 #召唤冷却/必填
+visibleDistance: 50.0 #怪物魂环可见距离/必填
+slots: #槽位配置/从0开始/后面可以加/这个是使用槽位时调用,不使用可以删
+  0: "魂环1"
+soulRing: #魂环配置/必填
+  神环:
+    path: "icon/魂环/神环.png"
+    animation: "背部"
+  千万年魂环:
+    path: "icon/魂环/千万年.png"
+    animation: "脚部"
+  百万年魂环:
+    path: "icon/魂环/百万年.png"
+    animation: "脚部"
+  十万年魂环:
+    path: "icon/魂环/十万年.png"
+    animation: "脚部"
+  万年魂环:
+    path: "icon/魂环/万年.png"
+    animation: "脚部"
+  千年魂环:
+    path: "icon/魂环/千年.png"
+    animation: "脚部"
+  百年魂环:
+    path: "icon/魂环/百年.png"
+    animation: "脚部"
+  十年魂环:
+    path: "icon/魂环/十年.png"
+    animation: "脚部"
+soulRingEntity:
+  十年魂兽:
+    name: "十年魂兽"
+    soulRing:
+      - path: "icon/魂环/十年.png"
+        animation: "实体"
+  魂师:
+    name: "测试的封号斗罗"
+    soulRing:
+      - path: "icon/魂环/百年.png"
+        animation: "实体"
+      - path: "icon/魂环/百年.png"
+        animation: "实体"
+      - path: "icon/魂环/千年.png"
+        animation: "实体"
+      - path: "icon/魂环/千年.png"
+        animation: "实体"
+      - path: "icon/魂环/万年.png"
+        animation: "实体"
+      - path: "icon/魂环/万年.png"
+        animation: "实体"
+      - path: "icon/魂环/万年.png"
+        animation: "实体"
+      - path: "icon/魂环/万年.png"
+        animation: "实体"
+      - path: "icon/魂环/十万年.png"
+        animation: "实体"
+      - path: "icon/魂环/百万年.png"
+        animation: "实体"
+soulRingAnimation: #魂环动画配置/必填
+  脚部: #动画名/有多少魂环配置多少/必填
+    glow: false #发光/必填
+    followPlayerEyes: false #跟随玩家目光/必填
+    followEntityDirection: false #跟随玩家方向/必填
+    initialPosition: #初始位置/必填
+      translateX: 0 #位置x/必填
+      translateY: 2.5 #位置y/必填
+      translateZ: 0 #位置z/必填
+      rotateX: 90 #旋转x/必填
+      rotateY: 0 #旋转y/必填
+      rotateZ: 0 #旋转z/必填
+      width: 5 #宽/必填
+      height: 4.88 #高/必填
+    animation: #这个是魂环动画/必填
+      0: #这个是第一个魂环
+        animation: #动画配置/动画顺序从0开始/必填
+          0: #有三种动画可以选rotate_animation,translate_animation,scale_animation
+            rotate_animation: #旋转
+              direction: z #方向
+              delay: 0 #延迟
+              angle: 360.0 #角度
+              duration: 1500 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+          1:
+            translate_animation: #平滑
+              direction: z #方向
+              delay: 0 #延迟
+              distance: 2.4 #距离到
+              duration: 1500 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+          2:
+            scale_animation: #缩放
+              delay: 0 #延迟
+              fromScale: 0.1 #缩放从
+              toScale: 1 #缩放到
+              duration: 1500 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+          3:
+            scale_animation: #缩放
+              delay: 750 #延迟
+              fromScale: 1 #缩放从
+              toScale: 0.2 #缩放到
+              duration: 750 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+      1: #这个是第二个魂环
+        animation:
+          0:
+            rotate_animation:
+              direction: z
+              delay: 0
+              angle: 360.0
+              duration: 1500
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          1:
+            translate_animation:
+              direction: z
+              delay: 0
+              distance: 2.4
+              duration: 1500
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          2:
+            scale_animation:
+              delay: 0
+              fromScale: 0.1
+              toScale: 1
+              duration: 1500
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          3:
+            scale_animation:
+              delay: 750
+              fromScale: 1
+              toScale: 0.3
+              duration: 750
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+  背部:
+    glow: false
+    followPlayerEyes: false
+    followEntityDirection: true
+    initialPosition:
+      translateX: 0
+      translateY: 1
+      translateZ: 0
+      rotateX: 0
+      rotateY: 0
+      rotateZ: 0
+      width: 5
+      height: 4.88
+    animation:
+      0:
+        animation:
+          0:
+            rotate_animation:
+              direction: z
+              delay: 0
+              angle: 360.0
+              duration: 1000
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          1:
+            translate_animation:
+              direction: z
+              delay: 0
+              distance: 0.5
+              duration: 1000
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          2:
+            scale_animation:
+              delay: 0
+              fromScale: 0.1
+              toScale: 1
+              duration: 1000
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          3:
+            scale_animation:
+              delay: 500
+              fromScale: 1
+              toScale: 0.3
+              duration: 500
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+  实体: #动画名/有多少魂环配置多少/必填
+    glow: false #发光/必填
+    followPlayerEyes: false #跟随玩家目光/必填
+    followEntityDirection: false #跟随玩家方向/必填
+    initialPosition: #初始位置/必填
+      translateX: 0 #位置x/必填
+      translateY: 2.5 #位置y/必填
+      translateZ: 0 #位置z/必填
+      rotateX: 90 #旋转x/必填
+      rotateY: 0 #旋转y/必填
+      rotateZ: 0 #旋转z/必填
+      width: 15 #宽/必填
+      height: 14.88 #高/必填
+    animation: #这个是魂环动画/必填
+      0: #这个是第一个魂环
+        animation: #动画配置/动画顺序从0开始/必填
+          0: #有三种动画可以选rotate_animation,translate_animation,scale_animation
+            rotate_animation: #旋转
+              direction: z #方向
+              delay: 0 #延迟
+              angle: 360.0 #角度
+              duration: 1500 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+          1:
+            translate_animation: #平滑
+              direction: z #方向
+              delay: 0 #延迟
+              distance: 2.4 #距离到
+              duration: 1500 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+          2:
+            scale_animation: #缩放
+              delay: 0 #延迟
+              fromScale: 0.1 #缩放从
+              toScale: 1 #缩放到
+              duration: 1500 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+          3:
+            scale_animation: #缩放
+              delay: 750 #延迟
+              fromScale: 1 #缩放从
+              toScale: 0.2 #缩放到
+              duration: 750 #期间
+              cycleCount: 1 #周期计数
+              fixed: true #固定
+              resetTime: 0 #重置时间
+      1: #这个是第二个魂环
+        animation:
+          0:
+            rotate_animation:
+              direction: z
+              delay: 0
+              angle: 360.0
+              duration: 1500
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          1:
+            translate_animation:
+              direction: z
+              delay: 0
+              distance: 2.4
+              duration: 1500
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          2:
+            scale_animation:
+              delay: 0
+              fromScale: 0.1
+              toScale: 1
+              duration: 1500
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
+          3:
+            scale_animation:
+              delay: 750
+              fromScale: 1
+              toScale: 0.3
+              duration: 750
+              cycleCount: 1
+              fixed: true
+              resetTime: 0
