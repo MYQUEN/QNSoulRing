@@ -1,3 +1,6 @@
+user: "" #账号
+authorization: "" #授权码
+
 conjure: 1 #0是用指令，1是用按键/必填
 key: "MOUSE_RIGHT" #conjure使用按键MOUSE_RIGHT是右键/这个是使用按键时调用,不使用可以删
 type: 1 #0是用槽位，1是用手中物品lore/必填
