@@ -10,7 +10,6 @@ import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.quen.qnsoulring.api.CirculateApi;
 import org.quen.qnsoulring.listener.SummonListener;
-import org.quen.qnsoulring.network.Client;
 import org.quen.qnsoulring.runnable.SummonRunnable;
 import org.quen.qnsoulring.util.WorldTextureUtil;
 
@@ -24,15 +23,6 @@ public final class QNSoulRing extends JavaPlugin {
     public void onEnable() {
         main = this;
         Config.reload();
-        if (!Client.authorization(main, "Mc80.starmc.cn", 42657, Config.config.getString("user"), Config.config.getString("authorization"))) {
-            getLogger().severe("===================================");
-            getLogger().severe(main.getName() + "插件授权失败！");
-            getLogger().severe("===================================");
-            main.getServer().getPluginManager().disablePlugin(this);
-            return;
-        } else {
-            getLogger().info("§a§l" + main.getName() + "插件授权成功");
-        }
         main.loadCommand();
         main.loadListener();
         CirculateApi.runTaskTimerAsynchronously(main, main::processor, 20);
